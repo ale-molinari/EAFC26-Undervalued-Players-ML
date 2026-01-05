@@ -13,7 +13,7 @@ This project uses machine learning to predict the "deserved" Overall Rating (OVR
 
 ## Tech Stack
 - Python, Pandas, Scikit-learn, RandomForestRegressor
-- Notebook: [EA FC 26 Bargain Hunter.ipynb](ea-fc-26-bargain-hunter.ipynb)
+- Notebook: [EA FC 26 Bargain Hunter.ipynb](ea-fc-26-find-the-best-bargains-in-career-mode.ipynb)
 
 ## How to use
 1. Open the notebook
